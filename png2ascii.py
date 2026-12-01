@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""png2ascii — convertit une image PNG en art ASCII affichable dans un terminal.
-
-Dépendance : Pillow  (pip install Pillow)
-
-Exemples :
-    python3 png2ascii.py photo.png
-    python3 png2ascii.py logo.png -w 100 --charset blocks
-    python3 png2ascii.py image.png --color -o out.txt
-    python3 png2ascii.py image.png --invert --bg white --charset ascii
-"""
 
 from __future__ import annotations
 
